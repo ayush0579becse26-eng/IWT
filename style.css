@@ -1,0 +1,9 @@
+/* External CSS for Practical 11 — CSS Styling Methods */
+.external-demo {
+    color: #28734f;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #eef7f1;
+    padding: 6px 9px;
+    border-left: 3px solid #6b9b7d;
+}
