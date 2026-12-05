@@ -1,78 +1,28 @@
-<!-- Practical 1: Client-Server Architecture and HTTP Requests -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Client Server Demo</title>
-    <style>
-        /* Simple styling additions for a neat practical-file appearance */
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            color: #333333;
-            background-color: #f7f8fa;
-            line-height: 1.5;
-            margin: 20px;
-        }
-        h1, h2, h3 {
-            color: #24476b;
-        }
-        h1 {
-            font-size: 28px;
-        }
-        h2 {
-            border-bottom: 1px solid #d5dde5;
-            padding-bottom: 5px;
-        }
-        mark, .highlight {
-            background-color: #fff1a8;
-            color: #333333;
-            padding: 2px 4px;
-        }
-        a {
-            color: #245b91;
-            transition: color 0.2s ease;
-        }
-        a:hover {
-            color: #c05a24;
-        }
-        button, input[type="submit"], input[type="reset"] {
-            cursor: pointer;
-            transition: background-color 0.2s ease;
-        }
-        button:hover, input[type="submit"]:hover, input[type="reset"]:hover {
-            background-color: #dce8f3;
-        }
-        input:focus, select:focus, textarea:focus {
-            outline: 2px solid #9bb9d4;
-            outline-offset: 1px;
-        }
-        table {
-            border-collapse: collapse;
-            max-width: 100%;
-        }
-        th, td {
-            border: 1px solid #cfd6dd;
-            padding: 7px 10px;
-        }
-        th {
-            background-color: #e8eef4;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-        @media (max-width: 600px) {
-            body { margin: 12px; }
-            table { display: block; overflow-x: auto; }
-        }
-    </style>
-
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Client-Server Demo</title>
 </head>
 <body>
-    <!-- Enhanced visual design: theme colours, responsive spacing, hover and focus states. -->
-    <h1>Client-Server Architecture</h1>
-    <p>Click the button to send a request to a server.</p>
-    <p><strong>Request:</strong> The browser sends an HTTP request to the server, and the server returns a response.</p>
-<p id="result">Waiting for response...</p>
+ <h1>Client-Server Demo</h1>
+ <p>Open Developer Tools (F12), go to the Network tab and click the button.</p>
+ <button onclick="sendRequest()">Send HTTP GET Request</button>
+ <pre id="result">Waiting...</pre>
+ <script>
+ function sendRequest() {
+ fetch("https://jsonplaceholder.typicode.com/users/1")
+ .then(function (response) {
+ return response.text().then(function (data) {
+ document.getElementById("result").textContent =
+ "Status: " + response.status + "\n\n" + data;
+ });
+ })
+ .catch(function (error) {
+ document.getElementById("result").textContent = "Error: " + error;
+ });
+ }
+ </script>
 </body>
 </html>
