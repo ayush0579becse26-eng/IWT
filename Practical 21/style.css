@@ -1,9 +1,25 @@
-/* External CSS for Practical 11 — CSS Styling Methods */
-.external-demo {
-    color: #28734f;
-    font-size: 18px;
-    font-weight: bold;
-    background-color: #eef7f1;
-    padding: 6px 9px;
-    border-left: 3px solid #6b9b7d;
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 1rem;
+    line-height: 1.5;
+    background-color: #f7f8f8;
+}
+
+header { margin-bottom: 20px; }
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    body { margin: 0.75rem; }
 }
