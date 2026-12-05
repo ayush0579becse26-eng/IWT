@@ -3,105 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayush Sareen | Student Profile</title>
+  <title>Product Cards - Box Model</title>
   <style>
-    /* INHERITANCE: font, colour and line-height set on body pass down */
+    /* border-box: the width includes padding and border */
+    * { box-sizing: border-box; }
+
     body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: #2d3748;
-      background-color: #eaf0f6;
-      line-height: 1.5;
-      margin: 0;
-      padding-bottom: 20px;
+      font-family: Arial, sans-serif;
+      color: #333333;
+      background-color: #f7f8fa;
+      margin: 20px;
     }
-    /* 1. ELEMENT selectors: target every header and h1 */
-    header {
-      background: linear-gradient(90deg, #1e3a5f, #2f6690);
-      text-align: center;
-      padding: 22px 10px;
-    }
-    h1 { color: #ffffff; margin: 0; font-size: 28px; }
-    header p { color: #dbe7f3; margin: 4px 0 0; }   /* descendant */
-    /* GROUPING selector: one rule for several elements */
-    h2, h3 { color: #1e3a5f; margin: 0 0 8px; }
-    /* 2. CLASS selector: any element with class="card" */
+
+    h1 { color: #24476b; margin-bottom: 5px; }
+
     .card {
+      display: inline-block;
+      vertical-align: top;
+      width: 220px;              /* total width of the card */
+      padding: 15px;             /* space inside the border */
+      margin: 10px;              /* space outside the border */
+      border: 2px solid #24476b; /* the border */
       background-color: #ffffff;
-      border: 1px solid #cfd8e3;
-      border-left: 6px solid #2f6690;
-      border-radius: 8px;
-      padding: 16px;
-      margin: 16px auto;
-      width: 72%;
     }
-    .avatar {
-      display: inline-block; width: 60px; height: 60px; line-height: 60px;
-      border-radius: 50%; background: #2f6690; color: #fff;
-      text-align: center; font-weight: bold; font-size: 22px;
+
+    .card h2 { margin: 0 0 8px; font-size: 20px; color: #24476b; }
+    .card p { margin: 0 0 10px; }
+    .price { color: green; font-weight: bold; }
+
+    .card button {
+      padding: 6px 14px;
+      border: 1px solid #24476b;
+      background-color: #e8eef4;
     }
-    /* 3. ID selector: the one element with id="student-name" */
-    #student-name { font-size: 26px; font-weight: bold; color: #1e3a5f; }
-    /* 4. ATTRIBUTE selectors */
-    a[target="_blank"] { color: #0a7d4f; font-weight: bold; }
-    input[type="text"] { border: 2px solid #2f6690; padding: 4px 8px; }
-    /* 5. COMBINED selectors */
-    .card > h2 { border-bottom: 2px solid #2f6690; }   /* child */
-    h2 + p { font-style: italic; }                     /* adjacent sibling */
-    p.badge { background: #fff3b0; display: inline-block; padding: 2px 10px; }
-    /* SPECIFICITY demo: all three target the same kind of paragraph */
-    p { color: gray; }            /* element = 0,0,1 (lowest)  */
-    .special { color: blue; }     /* class   = 0,1,0           */
-    #final { color: red; }        /* id      = 1,0,0 (highest) */
-    /* INHERITANCE demo: span inherits purple, p has its own rule */
-    .inherit-box { color: #6a1b9a; border: 2px dashed #6a1b9a; padding: 8px; }
-    .note { color: #b00020; }     /* child overrides inherited colour */
   </style>
 </head>
 <body>
-  <header>
-    <h1>Student Profile</h1>
-    <p>Ayush Sareen | Roll No. 2610990579 | Group G11</p>
-  </header>
+  <h1>Product Cards</h1>
+  <p>Prepared by Ayush Sareen | Roll No. 2610990579</p>
 
   <div class="card">
-    <h2>Personal Details</h2>
-    <p>Profile of a first-year B.E. (CSE) student.</p>
-    <span class="avatar">AS</span>
-    <p id="student-name">Ayush Sareen</p>
-    <p>Roll No.: 2610990579</p>
-    <p>Group: G11 | Semester: 1st</p>
-    <p>Course: B.E. Computer Science and Engineering</p>
-    <p class="badge">University: Chitkara University, Punjab</p>
+    <h2>Smart Watch</h2>
+    <p>Track your activity and stay connected.</p>
+    <p class="price">Rs. 2,499</p>
+    <button>Buy Now</button>
   </div>
 
   <div class="card">
-    <h2>Skills and Interests</h2>
-    <ul>
-      <li>C Programming</li>
-      <li>HTML and CSS</li>
-      <li class="note">Learning web development</li>
-      <li>Music, gym and coding</li>
-    </ul>
+    <h2>Wireless Earbuds</h2>
+    <p>Clear sound with a long battery life.</p>
+    <p class="price">Rs. 1,299</p>
+    <button>Buy Now</button>
   </div>
 
   <div class="card">
-    <h2>Specificity and Inheritance</h2>
-    <p>Element selector only: gray.</p>
-    <p class="special">Class beats element: blue.</p>
-    <p class="special" id="final">ID beats class and element: red.</p>
-    <div class="inherit-box">
-      <span>This span inherits purple from its parent.</span>
-      <p>This p has its own rule, so it stays gray.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>Links and Form</h2>
-    <p><a href="https://www.chitkara.edu.in" target="_blank">Chitkara website</a></p>
-    <p>
-      <label for="nick">Nickname:</label>
-      <input type="text" id="nick" value="Ayush">
-    </p>
+    <h2>Power Bank</h2>
+    <p>Charge your phone anywhere you go.</p>
+    <p class="price">Rs. 999</p>
+    <button>Buy Now</button>
   </div>
 </body>
 </html>
