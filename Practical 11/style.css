@@ -1,9 +1,20 @@
-/* External CSS for Practical 11 — CSS Styling Methods */
-.external-demo {
-    color: #28734f;
-    font-size: 18px;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f7;
+    line-height: 1.6;
+    margin: 28px;
+}
+
+#notice {
+    color: #315d75;
     font-weight: bold;
-    background-color: #eef7f1;
-    padding: 6px 9px;
-    border-left: 3px solid #6b9b7d;
+}
+
+.sample-box {
+    width: 55%;
+    padding: 16px;
+    margin-top: 18px;
+    border: 2px solid #708b91;
+    background-color: #ffffff;
+    text-align: center;
 }
