@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 14: Campus Cafe Menu - Flexbox Layout
+
+AIM
+To arrange menu items responsively using CSS Flexbox.
+
+DESCRIPTION
+The menu uses a flex container, wrapping, alignment, gaps, flexible item sizing, and a media query to stack menu items on smaller screens.
+
+SOURCE FILE
+practical14.html

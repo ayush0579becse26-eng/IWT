@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 3: Department Webpage
+
+AIM
+To build a structured department webpage using semantic HTML elements.
+
+DESCRIPTION
+The page uses header, navigation, sections, article, aside, and footer elements to present department information, programs, notices, and contact details.
+
+SOURCE FILE
+practical3.html

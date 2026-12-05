@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 7: HTML5 Form Validation
+
+AIM
+To apply built-in HTML5 validation attributes to form fields.
+
+DESCRIPTION
+The registration form demonstrates required fields, minimum and maximum lengths, email and telephone patterns, number limits, and URL input.
+
+SOURCE FILE
+practical7.html

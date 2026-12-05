@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 4: Course Information
+
+AIM
+To display course topics and a weekly schedule using HTML lists and tables.
+
+DESCRIPTION
+The page presents HTML, CSS, and JavaScript topics with nested lists and a weekly course schedule in a table.
+
+SOURCE FILE
+practical4.html

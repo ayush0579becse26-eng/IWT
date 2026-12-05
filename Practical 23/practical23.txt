@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 23: Maintenance of a Deployed Website
+
+AIM
+To demonstrate routine maintenance tasks for a deployed college website.
+
+DESCRIPTION
+The page contains updated website sections and a maintenance checklist covering content, links, validation, accessibility, mobile layout, and redeployment.
+
+SOURCE FILE
+practical23.html

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 11: CSS Styling Methods
+
+AIM
+To demonstrate inline, internal, and external CSS styling methods.
+
+DESCRIPTION
+The page compares inline styling, an internal CSS class, and an external stylesheet class. The accompanying style.css file provides the external rule.
+
+SOURCE FILE
+practical11.html

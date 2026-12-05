@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 10: Accessible College / Student Webpage
+
+AIM
+To improve webpage accessibility using semantic structure and accessible form controls.
+
+DESCRIPTION
+The page demonstrates a skip link, labelled navigation, meaningful image alternative text, keyboard focus styling, fieldset/legend, labels, and accessible form help text.
+
+SOURCE FILE
+practical10.html

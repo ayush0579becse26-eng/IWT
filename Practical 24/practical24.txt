@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 24: Mini Project - College Student Portal
+
+AIM
+To develop a mini college student portal using HTML, CSS, and Bootstrap.
+
+DESCRIPTION
+The portal combines a navigation bar, welcome section, course cards, notices, contact form, and footer in a responsive layout.
+
+SOURCE FILE
+practical24.html

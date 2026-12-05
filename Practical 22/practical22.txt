@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 22: Static Website for GitHub Pages
+
+AIM
+To create a simple static student website suitable for deployment with GitHub Pages.
+
+DESCRIPTION
+The page presents a student introduction, learning topics, navigation links, and a link to the IWT GitHub repository.
+
+SOURCE FILE
+practical22.html

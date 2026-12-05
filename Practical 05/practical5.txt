@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 5: Event Webpage
+
+AIM
+To create a college event webpage containing text, images, audio, and video elements.
+
+DESCRIPTION
+The page describes a Chitkara University tech fest and demonstrates navigation, figures, images, audio controls, video controls, and a footer.
+
+SOURCE FILE
+practical5.html

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 21: Cross-Browser Testing and Performance
+
+AIM
+To prepare a webpage for responsive cross-browser testing and basic performance optimisation.
+
+DESCRIPTION
+The page demonstrates responsive image and video sizing, flexible gallery layout, lazy image loading, and video preload settings.
+
+SOURCE FILE
+practical21.html

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 18: Bootstrap Grid System and Utility Classes
+
+AIM
+To use Bootstrap's responsive grid and utility classes to structure webpage content.
+
+DESCRIPTION
+The page demonstrates containers, rows, responsive columns, spacing utilities, backgrounds, borders, rounded corners, and flex utilities.
+
+SOURCE FILE
+practical18.html

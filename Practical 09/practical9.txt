@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 9: College Student Portal
+
+AIM
+To design a simple student portal layout with navigation, service sections, and a feedback form.
+
+DESCRIPTION
+The portal contains a header, navigation links, welcome section, student service buttons, and a feedback textarea.
+
+SOURCE FILE
+practical9.html

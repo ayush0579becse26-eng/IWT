@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 13: Product Card and CSS Box Model
+
+AIM
+To create a product card and demonstrate width, padding, margin, border, and box-sizing.
+
+DESCRIPTION
+The card displays a product image, name, description, price, and button while its CSS illustrates the box model.
+
+SOURCE FILE
+practical13.html

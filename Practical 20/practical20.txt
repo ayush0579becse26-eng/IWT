@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 20: Debugging HTML and CSS
+
+AIM
+To practise identifying and resolving common HTML and CSS issues using browser developer tools.
+
+DESCRIPTION
+The page provides a simple styled example and a checklist covering the Elements, Console, and Network tabs, followed by correction and reload.
+
+SOURCE FILE
+practical20.html

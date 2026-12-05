@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 17: CSS Motion Effects
+
+AIM
+To demonstrate CSS transforms, transitions, and keyframe animations.
+
+DESCRIPTION
+The page includes an animated heading, an image hover effect, a transitioning button and card, and a bouncing ball created with keyframes.
+
+SOURCE FILE
+practical17.html

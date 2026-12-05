@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 6: Student Online Registration Form
+
+AIM
+To design an online student registration form using HTML form controls.
+
+DESCRIPTION
+The form includes text and email fields, password input, radio buttons, checkboxes, a course dropdown, address textarea, and submit/reset controls.
+
+SOURCE FILE
+practical6.html

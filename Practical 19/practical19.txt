@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 19: Bootstrap Student Portal
+
+AIM
+To build a student portal interface using Bootstrap components and grid classes.
+
+DESCRIPTION
+The portal uses a Bootstrap navbar, responsive course cards, buttons, a grid layout, and a contact form.
+
+SOURCE FILE
+practical19.html

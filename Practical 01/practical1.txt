@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 1: Client-Server Architecture and HTTP Requests
+
+AIM
+To understand the client-server model and the role of HTTP requests and responses in communication between a browser and a web server.
+
+DESCRIPTION
+The page introduces a browser as the client, a server as the system that receives requests, and HTTP as the protocol used to exchange requests and responses.
+
+SOURCE FILE
+practical1.html

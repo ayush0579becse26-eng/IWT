@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 2: Personal Profile
+
+AIM
+To create a personal profile webpage using basic HTML elements.
+
+DESCRIPTION
+The page presents Ayush Sareen's introduction, education, hobbies, goal, a favourite quote, and contact links using headings, paragraphs, and hyperlinks.
+
+SOURCE FILE
+practical2.html

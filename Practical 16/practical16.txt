@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 16: Notice Board - CSS Pseudo-Classes and Pseudo-Elements
+
+AIM
+To style a notice board using CSS pseudo-classes and pseudo-elements.
+
+DESCRIPTION
+The page demonstrates before/after content, first-letter styling, nth-child, first-child, hover states, and link states.
+
+SOURCE FILE
+practical16.html

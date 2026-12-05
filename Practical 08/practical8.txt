@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 8: College Course Webpage and SEO
+
+AIM
+To create a course webpage and use basic search-engine metadata and a favicon link.
+
+DESCRIPTION
+The page demonstrates title, description and keyword metadata, a favicon reference, semantic page sections, and course information.
+
+SOURCE FILE
+practical8.html

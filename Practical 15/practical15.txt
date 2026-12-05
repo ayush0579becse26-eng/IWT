@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 15: Responsive News Portal
+
+AIM
+To create a responsive news portal layout using Flexbox and a media query.
+
+DESCRIPTION
+The page contains navigation and story cards arranged in columns on wider screens and stacked vertically on smaller screens.
+
+SOURCE FILE
+practical15.html
